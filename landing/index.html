@@ -16,8 +16,8 @@ h1,h2,h3{font-family:JF,Inter,sans-serif;text-transform:uppercase;line-height:.9
 .bar{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:16px 22px}.bar img{height:44px}
 .lang{display:flex;border:1px solid rgba(255,255,255,.4)}.lang button{background:none;border:0;color:#ddd;padding:6px 10px;font:600 12px Inter;cursor:pointer}.lang button.on{background:var(--o);color:#000}
 .hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:#000}
-.hero-vid{position:absolute;right:0;top:0;height:100%;width:56%;object-fit:cover}
-.hero-velo{position:absolute;inset:0;background:linear-gradient(90deg,#0E0E0E 0%,#0E0E0E 40%,rgba(14,14,14,.5) 58%,rgba(14,14,14,.1) 80%),linear-gradient(0deg,#0E0E0E 0%,rgba(14,14,14,0) 30%)}
+.hero-vid{position:absolute;right:0;top:0;height:100%;width:62%;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 18%,#000 48%);mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 18%,#000 48%)}   /* 05-12 (David): sin línea divisoria, el video se funde con el negro */
+.hero-velo{position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,14,14,.85) 0%,rgba(14,14,14,.55) 45%,rgba(14,14,14,.15) 75%,rgba(14,14,14,0) 100%),linear-gradient(0deg,#0E0E0E 0%,rgba(14,14,14,0) 30%)}
 .hero-in{position:relative;max-width:1120px;margin:0 auto;padding:120px 22px 56px;width:100%}
 h1{font-size:clamp(64px,9vw,128px);max-width:640px}h1 em{font-style:normal;color:var(--o)}
 .con{font-size:22px;margin:14px 0 22px;color:#eee}.con b{color:#fff}
@@ -46,7 +46,7 @@ h2{font-size:clamp(38px,5vw,62px);margin-bottom:18px}.txt p{color:#d2d2d2;font-s
 footer{text-align:center;padding:40px 20px 90px;color:#777;font-size:13px;border-top:1px solid #222}footer img{height:48px}
 .pega{display:none}
 @media(max-width:900px){.dos{grid-template-columns:1fr;gap:34px}.pasos{grid-template-columns:1fr 1fr}.tira{grid-template-columns:repeat(3,1fr)}
-.hero{align-items:flex-end}.hero-vid{width:100%;height:72%}.hero-velo{background:linear-gradient(0deg,#0E0E0E 0%,#0E0E0E 38%,rgba(14,14,14,.2) 70%,rgba(14,14,14,.45) 100%)}
+.hero{align-items:flex-end}.hero-vid{width:100%;height:72%;-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}.hero-velo{background:linear-gradient(0deg,#0E0E0E 0%,#0E0E0E 38%,rgba(14,14,14,.2) 70%,rgba(14,14,14,.45) 100%)}
 .hero-in{padding:56vh 20px 40px}.bar img{height:38px}
 .pega{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;background:var(--o);color:#000;text-align:center;font:700 20px JF;letter-spacing:.05em;padding:14px;text-decoration:none;box-shadow:0 6px 24px rgba(0,0,0,.5);transition:transform .25s}.pega.fuera{transform:translateY(140%)}}
 @media(max-width:520px){.pasos{grid-template-columns:1fr}.nums{grid-template-columns:1fr 1fr 1fr}.nums b{font-size:21px}.reloj div{min-width:64px}.cuenta p{font-size:17px}.fila{grid-template-columns:1fr}.datos li{padding:7px 12px}.datos b{font-size:22px}}
@@ -57,7 +57,7 @@ footer{text-align:center;padding:40px 20px 90px;color:#777;font-size:13px;border
 <div class="hero-in"><p class="kick"><span class="lv" lang="en">ONE DAY ONLY · TUESDAY, DECEMBER 29</span><span class="lv" lang="es">UN SOLO DÍA · MARTES 29 DE DICIEMBRE</span></p>
 <h1><span class="lv" lang="en">Freestyle<br><em>Clinic</em></span><span class="lv" lang="es">Clínica de<br><em>freestyle</em></span></h1>
 <p class="con"><span class="lv" lang="en">with <b>Adonias</b>, the King of Dribbling</span><span class="lv" lang="es">con <b>Adonias</b>, el Rey del Drible</span></p>
-<ul class="datos"><li><b>DEC 29</b><span class="lv" lang="en">10 AM – 12 PM</span><span class="lv" lang="es">10 a. m. – 12 m.</span></li><li><b>6–14</b><span class="lv" lang="en">years old</span><span class="lv" lang="es">años</span></li><li><b>MIAMI</b><span class="lv" lang="en">our field</span><span class="lv" lang="es">nuestra cancha</span></li></ul>
+<ul class="datos"><li><b><span class="lv" lang="en">DEC 29</span><span class="lv" lang="es">29 DIC</span></b><span class="lv" lang="en">10 AM – 12 PM</span><span class="lv" lang="es">10 a. m. – 12 m.</span></li><li><b>6–14</b><span class="lv" lang="en">years old</span><span class="lv" lang="es">años</span></li><li><b>MIAMI</b><span class="lv" lang="en">our field</span><span class="lv" lang="es">nuestra cancha</span></li></ul>
 <a class="btn" href="#registro"><span class="lv" lang="en">SAVE YOUR SPOT</span><span class="lv" lang="es">RESERVA TU CUPO</span></a>
 <p class="garantia"><span class="lv" lang="en">Limited to 60 kids · Groups of 5 · One day only</span><span class="lv" lang="es">Máximo 60 niños · Grupos de 5 · Un solo día</span></p></div></section>
 
