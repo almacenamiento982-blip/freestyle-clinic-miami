@@ -33,7 +33,7 @@ h2{font-size:clamp(38px,5vw,62px);margin-bottom:18px}.txt p{color:#d2d2d2;font-s
 .prog{background:var(--b)}.pasos{list-style:none;padding:0;margin:30px 0 0;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
 .pasos li{background:var(--n);padding:20px 18px;border-top:3px solid var(--o)}.pasos li>b{font:700 40px JF;color:var(--o)}.pasos h3{font-size:22px;margin:8px 0}.pasos p{margin:0;color:#c8c8c8;font-size:14.5px}
 .gal{overflow:hidden}.tira{display:grid;grid-template-columns:repeat(6,1fr)}.tira img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
-.precio{display:flex;align-items:baseline;gap:12px;margin:10px 0 14px}.precio b{font:700 72px JF;color:var(--o);line-height:1}.precio span{color:#ccc}
+.precio{display:flex;align-items:baseline;gap:12px;margin:10px 0 14px}.precio b{font:700 72px JF;color:var(--o);line-height:1}.precio span{color:#ccc}.precio s{font:700 40px JF;color:#888;text-decoration-thickness:3px}.lanz{font:700 15px JF;letter-spacing:.12em;color:var(--o);margin:14px 0 0}.luego{color:#aaa;font-size:14px;margin:-6px 0 14px}
 .inc{list-style:none;padding:0;margin:0 0 16px}.inc li{padding:6px 0 6px 26px;position:relative;color:#ddd}.inc li:before{content:"✓";position:absolute;left:0;color:var(--o);font-weight:700}
 .seguro{font-size:14px;color:var(--g)!important}
 .form{background:#fff;color:#111;padding:26px 24px}.form h3{color:#111;font-size:22px;margin:4px 0 12px}.paso+.paso{margin-top:18px;padding-top:16px;border-top:1px solid #e5e5e5}
@@ -78,7 +78,9 @@ footer{text-align:center;padding:40px 20px 90px;color:#777;font-size:13px;border
 
 <section class="registro" id="registro"><div class="in dos"><div class="txt">
 <p class="kick"><span class="lv" lang="en">REGISTRATION</span><span class="lv" lang="es">INSCRIPCIÓN</span></p><h2><span class="lv" lang="en">Save your spot</span><span class="lv" lang="es">Reserva tu cupo</span></h2>
-<div class="precio"><b>$150</b><span><span class="lv" lang="en">per child · everything included</span><span class="lv" lang="es">por niño · todo incluido</span></span></div>
+<p class="lanz"><span class="lv" lang="en">LAUNCH PRICE · FIRST 20 KIDS</span><span class="lv" lang="es">PRECIO DE LANZAMIENTO · PRIMEROS 20 NIÑOS</span></p>
+<div class="precio"><s>$150</s><b>$99</b><span><span class="lv" lang="en">per child · everything included</span><span class="lv" lang="es">por niño · todo incluido</span></span></div>
+<p class="luego"><span class="lv" lang="en">After the first 20 spots, the price goes back to $150.</span><span class="lv" lang="es">Después de los primeros 20 cupos, el precio vuelve a $150.</span></p>
 <ul class="inc"><li><span class="lv" lang="en">Freestyle show with challenges</span><span class="lv" lang="es">Show de freestyle con retos</span></li><li><span class="lv" lang="en">Dribbling clinic in groups of 5</span><span class="lv" lang="es">Clínica de dribles en grupos de 5</span></li><li><span class="lv" lang="en">3v3 games with Adonias</span><span class="lv" lang="es">Partidos 3v3 con Adonias</span></li><li><span class="lv" lang="en">Prizes, certificate, photo and autograph</span><span class="lv" lang="es">Premios, certificado, foto y autógrafo</span></li></ul>
 <p class="seguro"><span class="lv" lang="en">Secure payment with Stripe. You receive the confirmation by email right away.</span><span class="lv" lang="es">Pago seguro con Stripe. La confirmación te llega al correo de inmediato.</span></p></div>
 <form class="form" id="form" novalidate>
@@ -93,7 +95,7 @@ footer{text-align:center;padding:40px 20px 90px;color:#777;font-size:13px;border
 <label><span class="lv" lang="en">Club or academy (optional)</span><span class="lv" lang="es">Club o academia (opcional)</span><input name="club"></label></div>
 <label class="chk"><input type="checkbox" name="foto" required> <span class="lv" lang="en">I agree to the clinic terms and to photos and videos of the event being used on Juventus Academy Miami social media.</span><span class="lv" lang="es">Acepto las condiciones de la clínica y que las fotos y videos del evento se usen en las redes de Juventus Academy Miami.</span></label>
 <p class="err" hidden><span class="lv" lang="en">Please complete the highlighted fields.</span><span class="lv" lang="es">Completa los campos marcados.</span></p>
-<button class="btn" type="submit"><span class="lv" lang="en">CONTINUE TO PAYMENT · $150</span><span class="lv" lang="es">CONTINUAR AL PAGO · $150</span></button>
+<button class="btn" type="submit"><span class="lv" lang="en">CONTINUE TO PAYMENT · $99</span><span class="lv" lang="es">CONTINUAR AL PAGO · $99</span></button>
 <p class="mini"><span class="lv" lang="en">You will be taken to Stripe's secure checkout.</span><span class="lv" lang="es">Te llevamos al pago seguro de Stripe.</span></p></form>
 <div class="ok" id="ok" hidden><b>✓</b><h3><span class="lv" lang="en">You are in!</span><span class="lv" lang="es">¡Listo, tu cupo está reservado!</span></h3><p><span class="lv" lang="en">We sent the confirmation to your email. See you on December 30!</span><span class="lv" lang="es">Te enviamos la confirmación al correo. ¡Nos vemos el 30 de diciembre!</span></p></div></div></section>
 
